@@ -2719,7 +2719,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "CD4017BE:DIP794W45P254L1969H508Q16"
 			(at 175.26 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2843,7 +2843,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -2936,7 +2936,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 92.202 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -3016,7 +3016,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical"
 			(at 90.17 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3208,7 +3208,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3477,7 +3477,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3570,7 +3570,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm"
 			(at 113.9952 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -3652,7 +3652,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3743,7 +3743,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 95.25 126.6952 0)
 			(hide yes)
 			(show_name no)
@@ -4058,7 +4058,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -4151,7 +4151,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4396,7 +4396,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4722,7 +4722,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -4815,7 +4815,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4908,7 +4908,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 218.44 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5156,7 +5156,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 216.662 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -5238,7 +5238,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 95.25 64.77 0)
 			(hide yes)
 			(show_name no)
