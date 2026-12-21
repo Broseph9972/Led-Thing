@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CD4017BE")(type "KiCad")(uri "${KIPRJMOD}/CD4017BE.kicad_sym")(options "")(descr "CD4017BE"))
+)
